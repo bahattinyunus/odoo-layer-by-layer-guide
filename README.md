@@ -1,6 +1,9 @@
 ﻿
 # Katman Katman Odoo 🚀
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Odoo (OpenERP) ekosistemine sıfırdan başlayıp, sistem mimarisine ve iş mantığı katmanlarına derinlemesine inmeyi hedefleyen açık kaynaklı bir öğrenme, uygulama ve eğitim deposudur. 
 
 Bu repo, Odoo'yu sadece "kullanmayı" değil; onun arkasındaki veri modellemesini, iş akışlarını (workflows) ve genişletilebilir modüler yapısını **katman katman** parçalayarak anlamak isteyen geliştiriciler ve sistem mimarları için tasarlanmıştır.
